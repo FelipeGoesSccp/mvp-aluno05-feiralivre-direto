@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FeiraLivre Direto</string>
+    <string name="title_activity_main">FeiraLivre Direto</string>
+    <string name="package_name">com.aluno05.feiralivredireto</string>
+    <string name="custom_url_scheme">com.aluno05.feiralivredireto</string>
+</resources>
